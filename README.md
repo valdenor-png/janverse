@@ -1,15 +1,10 @@
-# JANVERSE — Notícias de Games e Cinema
+# JANVERSE — Informação que te move
 
-Portal de notícias, história e tecnologia de games e cinema.
-Site estático em HTML, CSS e JS, pronto para deploy na Vercel.
+Revista digital de games e cinema. Site estático em um único arquivo (`index.html`, com HTML, CSS e JS comentados por seção), pronto para deploy na Vercel.
 
-## Estrutura
+## Editar o conteúdo
 
-- `index.html`: a página inicial.
-- `css/style.css`: o visual (cores e fontes em variáveis no topo).
-- `js/data.js`: todo o conteúdo (notícias, linha do tempo, guias, vídeos).
-- `js/hero3d.js`: o objeto 3D do hero (Three.js, só no desktop).
-- `js/main.js`: renderização, animações (GSAP + ScrollTrigger), Lenis, busca e filtros.
+As notícias ficam no início do `<script>`, no array `NEWS`. As listas de cada seção ficam em `HERO`, `LISTS`, `DUO` e `TICKER`.
 
 ## Rodar localmente
 
