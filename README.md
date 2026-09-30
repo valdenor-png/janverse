@@ -4,7 +4,7 @@ Revista digital de games e cinema. Site estático em um único arquivo (`index.h
 
 ## Editar o conteúdo
 
-As notícias ficam no início do `<script>`, no array `NEWS`. As listas de cada seção ficam em `HERO`, `LISTS`, `DUO` e `TICKER`.
+As notícias ficam no início do `<script>`, no array `NEWS` (fontes em `SRC`). As listas de cada seção ficam em `HERO`, `LISTS`, `DUO` e `TICKER`; cada seção mostra 6 notícias e o restante abre no botão "Ver mais". As datas de estreia ficam em `AGENDA`. A lista da Redação é montada a partir dos autores das notícias.
 
 ## Rodar localmente
 
