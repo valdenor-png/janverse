@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre o projeto | JANVERSE</title>
+<meta name="description" content="Documentação do trabalho de Programação Web: planejamento, metodologia, arquitetura, identidade visual e requisitos do site JANVERSE.">
+<meta name="theme-color" content="#14161B">
+<meta property="og:title" content="Sobre o projeto | JANVERSE">
+<meta property="og:description" content="Documentação do trabalho de Programação Web: planejamento, metodologia, arquitetura, identidade visual e requisitos do site JANVERSE.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="JANVERSE">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&amp;fit=crop&amp;q=70&amp;w=1200&amp;h=630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2314161B'/%3E%3Cpath d='M20 7v12a5 5 0 0 1-10 0' fill='none' stroke='%23FF3B30' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Ícones (SVG sprite) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mega" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 10v4h3l7 5V5L6 10H3Zm13-1.5a4 4 0 0 1 0 7M18.5 6a7.5 7.5 0 0 1 0 12"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="m5 15 7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="2.4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5Z"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 3c.4 2.2 1.9 3.8 4.1 4v3.1a7.4 7.4 0 0 1-4.1-1.3v6.3A5.9 5.9 0 1 1 10.7 9.3v3.2a2.8 2.8 0 1 0 2.8 2.8V3h3.1Z"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21h2.9Z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="5" width="17" height="15.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14"/><path d="m3 6 9 7 9-7"/></g></symbol>
+  <!-- ícones do cubo 3D -->
+  <symbol id="c-pad" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 15h18c5 0 7 3 8 7l2 8c1 4-3 7-6 4l-4-4H15l-4 4c-3 3-7 0-6-4l2-8c1-4 3-7 8-7z"/><path d="M15 21v6M12 24h6"/><circle cx="32" cy="22" r="1.4" fill="currentColor"/><circle cx="35.5" cy="26" r="1.4" fill="currentColor"/></g></symbol>
+  <symbol id="c-clap" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M8 20h32v20H8z"/><path d="M8 20l-1-7 31-6 2 7"/><path d="M15 12l5 7M24 10l5 7M33 8l4 6"/></g></symbol>
+  <symbol id="c-pop" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M12 18l4 24h16l4-24z"/><path d="M12 18c-3-5 4-10 8-6 1-5 9-5 9 0 4-3 10 2 7 6"/><path d="M21 20l1 21M27 20l-1 21"/></g></symbol>
+  <symbol id="c-play" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="6" y="10" width="36" height="28" rx="3"/><path d="M20 18v12l10-6z" fill="currentColor"/></g></symbol>
+</svg>
+
+
+<!-- =========================================================
+     BARRA SUPERIOR: manchetes + busca + redes sociais
+     ========================================================= -->
+<div class="topbar" id="topo">
+  <div class="container topbar-news">
+    <span class="badge-news"><svg><use href="#i-mega"/></svg>Últimas notícias</span>
+    <div class="ticker" aria-label="Manchetes recentes"></div>
+    <div class="ticker-nav">
+      <button class="t-prev" aria-label="Manchete anterior"><svg><use href="#i-left"/></svg></button>
+      <button class="t-next" aria-label="Próxima manchete"><svg><use href="#i-right"/></svg></button>
+    </div>
+  </div>
+  <div class="container topbar-tools">
+    <form class="search" role="search" onsubmit="return false">
+      <label for="q" class="sr-only">Buscar notícias</label>
+      <svg aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="q" type="search" placeholder="Buscar notícias…" autocomplete="off">
+      <div class="search-results" hidden></div>
+    </form>
+    <ul class="socials" aria-label="Redes sociais">
+      <li><a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a></li>
+      <li><a href="https://youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#i-youtube"/></svg></a></li>
+      <li><a href="https://x.com/" target="_blank" rel="noopener" aria-label="X"><svg><use href="#i-x"/></svg></a></li>
+      <li><a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#i-tiktok"/></svg></a></li>
+      <li><a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-facebook"/></svg></a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- =========================================================
+     CABEÇALHO: logotipo + banner
+     ========================================================= -->
+<header class="masthead">
+  <div class="container masthead-in">
+    <a href="index.html" class="logo" aria-label="JANVERSE — página inicial">
+      <span class="logo-word"><span class="logo-mark" aria-hidden="true"></span>JAN<b>VERSE</b></span>
+      <span class="logo-slogan">Informação que te move</span>
+    </a>
+    <a href="agenda.html" class="ad" aria-label="Agenda de lançamentos do JANVERSE">
+      <span class="ad-bg" aria-hidden="true"></span>
+      <span class="ad-label">Publicidade</span>
+      <span class="ad-in">
+        <span class="ad-copy"><strong>Agenda <em>JANVERSE</em></strong><span>Estreias de games e cinema, com lembrete no calendário</span></span>
+        <span class="ad-date" aria-hidden="true">2026</span>
+        <span class="btn">Ver agenda <svg><use href="#i-arrow"/></svg></span>
+      </span>
+    </a>
+  </div>
+</header>
+
+<!-- =========================================================
+     MENU PRINCIPAL (o item da página atual fica destacado)
+     ========================================================= -->
+<nav class="menu" aria-label="Menu principal">
+  <div class="container menu-in">
+    <ul class="menu-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="cinema.html">Cinema</a></li>
+      <li><a href="tecnologia.html">Tecnologia</a></li>
+      <li><a href="agenda.html">Agenda</a></li>
+      <li><a href="sobre.html">Quem Somos</a></li>
+      <li><a href="contato.html">Contato</a></li>
+      <li><a href="projeto.html" class="is-active" aria-current="page">Projeto</a></li>
+    </ul>
+    <span class="menu-date" id="today"></span>
+    <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+  <button class="mobile-close" aria-label="Fechar menu"><svg><use href="#i-close"/></svg></button>
+  <ul>
+    <li><a href="index.html">Início</a></li>
+    <li><a href="games.html">Games</a></li>
+    <li><a href="cinema.html">Cinema</a></li>
+    <li><a href="tecnologia.html">Tecnologia</a></li>
+    <li><a href="agenda.html">Agenda</a></li>
+    <li><a href="sobre.html">Quem Somos</a></li>
+    <li><a href="contato.html">Contato</a></li>
+    <li><a href="projeto.html" class="is-active" aria-current="page">Projeto</a></li>
+  </ul>
+</div>
+
+<noscript><p style="padding:16px;background:#FF3B30;color:#fff;text-align:center">Ative o JavaScript para ver as notícias do JANVERSE.</p></noscript>
+
+<main id="conteudo">
+  <!-- Cabeçalho da página -->
+  <section class="page-head">
+    <div class="container">
+      <nav class="crumbs" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span aria-current="page">Projeto</span></nav>
+      <h1>Sobre o projeto</h1>
+      <p>Documentação do trabalho “Planejamento, desenvolvimento e publicação de um website”, da disciplina de Programação Web do IFPA Campus Castanhal.</p>
+    </div>
+  </section>
+
+  <section class="section container" aria-label="Documentação">
+    <div class="doc-layout">
+      <nav class="toc" aria-label="Sumário">
+        <h2>Sumário</h2>
+        <ol>
+          <li><a href="#identificacao">1. Identificação</a></li>
+          <li><a href="#tema">2. Tema e objetivo</a></li>
+          <li><a href="#publico">3. Público-alvo</a></li>
+          <li><a href="#metodologia">4. Metodologia</a></li>
+          <li><a href="#arquitetura">5. Arquitetura da informação</a></li>
+          <li><a href="#identidade">6. Identidade visual</a></li>
+          <li><a href="#tecnologias">7. Tecnologias e ferramentas</a></li>
+          <li><a href="#interatividade">8. Recursos interativos</a></li>
+          <li><a href="#requisitos">9. Requisitos atendidos</a></li>
+          <li><a href="#publicacao">10. Publicação</a></li>
+          <li><a href="#creditos">11. Créditos e fontes</a></li>
+        </ol>
+      </nav>
+
+      <div class="doc">
+        <section class="doc-sec" id="identificacao">
+          <h2>1. Identificação</h2>
+          <dl class="idcard">
+            <div><dt>Instituição</dt><dd>Instituto Federal do Pará (IFPA), Campus Castanhal</dd></div>
+            <div><dt>Curso</dt><dd>Licenciatura em Informática, turma 2024</dd></div>
+            <div><dt>Disciplina</dt><dd>Programação Web</dd></div>
+            <div><dt>Docente</dt><dd>Prof. Diego Smith</dd></div>
+            <div><dt>Discente</dt><dd>[Seu nome completo]</dd></div>
+            <div><dt>Atividade</dt><dd>Planejamento, desenvolvimento e publicação de um website (individual, 2º bimestre)</dd></div>
+            <div><dt>Entrega</dt><dd>25/11/2026</dd></div>
+          </dl>
+        </section>
+
+        <section class="doc-sec" id="tema">
+          <h2>2. Tema e objetivo</h2>
+          <p>O <b>JANVERSE</b> é um website de caráter <b>informativo e cultural</b>: uma revista digital de notícias sobre games, cinema e a indústria de tecnologia e entretenimento.</p>
+          <p><b>Problema:</b> quem acompanha games e cinema precisa visitar vários sites, muitas vezes em inglês, e nem sempre sabe de onde veio a informação.</p>
+          <p><b>Solução proposta:</b> um portal único, em português, com notícias curtas, agenda de lançamentos e o link da fonte original em todas as matérias.</p>
+          <h3>Objetivo geral</h3>
+          <p>Desenvolver um website funcional, organizado e responsivo, aplicando planejamento, arquitetura da informação, design de interfaces, programação e usabilidade.</p>
+          <h3>Objetivos específicos</h3>
+          <ul class="bul">
+            <li>Organizar o conteúdo em 8 páginas interligadas por um menu único.</li>
+            <li>Criar uma identidade visual própria (logotipo, paleta de cores e tipografia).</li>
+            <li>Garantir boa leitura em celulares, tablets e computadores.</li>
+            <li>Oferecer recursos interativos úteis ao leitor: busca, filtros, lembretes e formulário.</li>
+            <li>Publicar o site em ambiente online.</li>
+          </ul>
+        </section>
+
+        <section class="doc-sec" id="publico">
+          <h2>3. Público-alvo</h2>
+          <p>Jovens e adultos, principalmente de 15 a 35 anos, que jogam videogame e/ou acompanham lançamentos de cinema e séries. A maior parte acessa pelo celular, por isso o site foi projetado primeiro para telas pequenas (<i>mobile first</i>).</p>
+        </section>
+
+        <section class="doc-sec" id="metodologia">
+          <h2>4. Metodologia de desenvolvimento</h2>
+          <p>Foi adotado o <b>modelo incremental</b>, organizado com um <b>quadro Kanban</b> (A fazer → Fazendo → Feito).</p>
+          <h3>Justificativa</h3>
+          <ul class="bul">
+            <li><b>Projeto individual:</b> metodologias com papéis e cerimônias de equipe, como o Scrum completo, não se aplicam a uma pessoa só. O Kanban é simples e funciona bem para um único desenvolvedor.</li>
+            <li><b>Entregas parciais:</b> no modelo incremental, cada versão já é um site funcionando. Isso reduz o risco de chegar ao prazo sem nada para mostrar.</li>
+            <li><b>Requisitos que mudam:</b> o site começou como página única e depois precisou ser dividido em várias páginas para atender à atividade. Trabalhar em incrementos permitiu essa mudança sem recomeçar do zero.</li>
+            <li><b>Rastreabilidade:</b> cada incremento foi registrado como um <i>commit</i> no Git, o que documenta a evolução do projeto.</li>
+          </ul>
+          <h3>Etapas do processo</h3>
+          <ol class="steps">
+            <li><b>Planejamento</b><span>Escolha do tema, definição do público-alvo e levantamento dos requisitos da atividade.</span></li>
+            <li><b>Arquitetura da informação</b><span>Definição das páginas, do menu e do que entra em cada seção (mapa do site).</span></li>
+            <li><b>Design de interface</b><span>Identidade visual, paleta, tipografia e layout pensado primeiro para o celular.</span></li>
+            <li><b>Desenvolvimento</b><span>HTML semântico, CSS responsivo e JavaScript para as interações.</span></li>
+            <li><b>Testes</b><span>Testes em navegadores diferentes, no celular e no modo responsivo das ferramentas do navegador; verificação de acessibilidade e desempenho com o Lighthouse.</span></li>
+            <li><b>Publicação</b><span>Versionamento no GitHub e publicação na Vercel.</span></li>
+          </ol>
+          <h3>Incrementos entregues</h3>
+          <ol class="steps">
+            <li><b>Versão 1: portal de notícias</b><span>Primeira versão, com HTML, CSS e JS em arquivos separados.</span></li>
+            <li><b>Versão 2: revista digital otimizada</b><span>Novo layout de revista, imagens responsivas e melhorias de desempenho.</span></li>
+            <li><b>Versão 3: conteúdo completo</b><span>Mais notícias, agenda de lançamentos, seção Quem somos e contatos.</span></li>
+            <li><b>Versão 4: adequação à atividade</b><span>Divisão em 8 páginas, formulário de contato com validação, filtros na agenda, números animados e esta documentação.</span></li>
+          </ol>
+          <h3>Quadro Kanban (situação final)</h3>
+          <div class="kanban">
+            <div class="kb"><h3>A fazer (melhorias futuras)</h3><ul><li>Enviar o formulário para um servidor</li><li>Página própria para cada notícia</li><li>Modo escuro</li></ul></div>
+            <div class="kb" data-cat="Cinema" style="border-top-color:var(--gold)"><h3>Fazendo</h3><ul><li>Preparar a apresentação</li></ul></div>
+            <div class="kb" style="border-top-color:var(--teal)"><h3>Feito</h3><ul><li>8 páginas e menu</li><li>Identidade visual</li><li>Layout responsivo</li><li>Recursos interativos</li><li>Publicação online</li></ul></div>
+          </div>
+        </section>
+
+        <section class="doc-sec" id="arquitetura">
+          <h2>5. Arquitetura da informação</h2>
+          <p>O site tem <b>8 páginas</b>. Todas compartilham o mesmo cabeçalho, menu e rodapé, e o item da página atual fica destacado no menu. As páginas internas mostram uma trilha (“Início / Página”) para o usuário saber onde está.</p>
+          <h3>Mapa do site</h3>
+          <ul class="tree">
+            <li><a href="index.html"><b>Início</b> <code>index.html</code></a>
+              <ul>
+                <li><a href="games.html"><b>Games</b> <code>games.html</code></a></li>
+                <li><a href="cinema.html"><b>Cinema</b> <code>cinema.html</code></a></li>
+                <li><a href="tecnologia.html"><b>Tecnologia</b> <code>tecnologia.html</code></a></li>
+                <li><a href="agenda.html"><b>Agenda</b> <code>agenda.html</code></a></li>
+                <li><a href="sobre.html"><b>Quem somos</b> <code>sobre.html</code></a></li>
+                <li><a href="contato.html"><b>Contato</b> <code>contato.html</code></a></li>
+                <li><a href="projeto.html"><b>Projeto</b> <code>projeto.html</code></a></li>
+              </ul>
+            </li>
+          </ul>
+          <h3>O que tem em cada página</h3>
+          <ul class="bul">
+            <li><b>Início:</b> destaques em mosaico, prévia de cada categoria, banner com contagem regressiva, próximos lançamentos e destaques da semana.</li>
+            <li><b>Games, Cinema e Tecnologia:</b> todas as notícias da categoria, com imagem, resumo, autor, data e fonte.</li>
+            <li><b>Agenda:</b> datas de estreia com filtros e lembrete para o calendário.</li>
+            <li><b>Quem somos:</b> história, números da revista, redação, missão, visão e valores.</li>
+            <li><b>Contato:</b> formulário com validação, canais de e-mail e dúvidas frequentes.</li>
+            <li><b>Projeto:</b> esta documentação.</li>
+          </ul>
+          <h3>Organização dos arquivos</h3>
+          <ul class="tree">
+            <li><span><b>janverse/</b></span>
+              <ul>
+                <li><span><code>index.html, games.html, cinema.html, tecnologia.html, agenda.html, sobre.html, contato.html, projeto.html</code></span></li>
+                <li><span><b>css/</b> <code>style.css</code> (estilo único para todas as páginas)</span></li>
+                <li><span><b>js/</b> <code>dados.js</code> (notícias e agenda) · <code>main.js</code> (interações)</span></li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+
+        <section class="doc-sec" id="identidade">
+          <h2>6. Identidade visual</h2>
+          <h3>Logotipo</h3>
+          <p>O logotipo foi feito só com CSS: um quadrado escuro com o canto cortado e um triângulo vermelho de “play”, ao lado do nome <b>JAN<span style="color:var(--accent)">VERSE</span></b> e do slogan “Informação que te move”. O mesmo símbolo é usado como ícone da aba do navegador.</p>
+          <div class="font-card" style="display:inline-grid;justify-self:start"><span class="logo"><span class="logo-word"><span class="logo-mark" aria-hidden="true"></span>JAN<b>VERSE</b></span><span class="logo-slogan">Informação que te move</span></span></div>
+          <h3>Paleta de cores</h3>
+          <p>Cada categoria tem uma cor própria, usada nas etiquetas, títulos e bordas: vermelho para Games, dourado para Cinema e verde-água para Tecnologia.</p>
+          <div class="swatches">
+            <div class="sw"><i style="--s:#14161B"></i><span><b>Carbono</b>#14161B · base</span></div>
+            <div class="sw"><i style="--s:#FF3B30"></i><span><b>Vermelho</b>#FF3B30 · destaque e Games</span></div>
+            <div class="sw"><i style="--s:#FFB400"></i><span><b>Dourado</b>#FFB400 · Cinema</span></div>
+            <div class="sw"><i style="--s:#10B39B"></i><span><b>Verde-água</b>#10B39B · Tecnologia</span></div>
+            <div class="sw"><i style="--s:#F4F3EF"></i><span><b>Papel</b>#F4F3EF · fundo</span></div>
+            <div class="sw"><i style="--s:#6B6F78"></i><span><b>Cinza</b>#6B6F78 · textos de apoio</span></div>
+          </div>
+          <h3>Tipografia</h3>
+          <div class="fonts">
+            <div class="font-card"><strong style="font-family:var(--f-title);font-weight:900;text-transform:uppercase">Archivo</strong><span>Títulos, menu e etiquetas. Pesos 800 e 900, sempre em caixa alta.</span></div>
+            <div class="font-card"><strong style="font-family:var(--f-body);font-weight:600">Inter</strong><span>Textos corridos. Pesos 400 e 600, com boa leitura em telas pequenas.</span></div>
+          </div>
+          <h3>Padrão visual</h3>
+          <ul class="bul">
+            <li>Estilo de revista impressa: títulos fortes, linhas pontilhadas, numeração das seções e etiquetas com o canto cortado.</li>
+            <li>Ícones desenhados em SVG, reunidos em um único <i>sprite</i> no topo de cada página.</li>
+            <li>As cores ficam em variáveis CSS (<code>--accent</code>, <code>--gold</code>…), então trocar uma cor no arquivo muda o site inteiro.</li>
+          </ul>
+        </section>
+
+        <section class="doc-sec" id="tecnologias">
+          <h2>7. Tecnologias e ferramentas</h2>
+          <ul class="bul">
+            <li><b>HTML5 semântico:</b> <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code>, <code>footer</code>, <code>time</code> e atributos ARIA para leitores de tela.</li>
+            <li><b>CSS3:</b> variáveis, Grid, Flexbox, media queries, animações, transformações 3D (cubo girando e efeito de inclinação nos cards).</li>
+            <li><b>JavaScript puro</b>, sem bibliotecas: monta as notícias a partir de <code>dados.js</code> e controla busca, filtros, contagem regressiva, formulário e animações. Usa <code>IntersectionObserver</code>, <code>Intl.DateTimeFormat</code> e <code>Blob</code> para gerar o arquivo de calendário.</li>
+            <li><b>Google Fonts:</b> fontes Archivo e Inter.</li>
+            <li><b>Unsplash:</b> fotos ilustrativas, carregadas em tamanhos diferentes para cada tela (<code>srcset</code>).</li>
+            <li><b>Git e GitHub:</b> controle de versão.</li>
+            <li><b>Vercel:</b> hospedagem e publicação do site.</li>
+            <li><b>Ferramentas do navegador (DevTools) e Lighthouse:</b> testes de responsividade, acessibilidade e desempenho.</li>
+          </ul>
+        </section>
+
+        <section class="doc-sec" id="interatividade">
+          <h2>8. Recursos interativos</h2>
+          <p>A atividade pede pelo menos dois recursos interativos. O site tem os seguintes:</p>
+          <ol class="steps">
+            <li><b>Busca instantânea</b><span>Campo no topo de todas as páginas; os resultados aparecem enquanto o usuário digita, ignorando acentos. Dá para navegar pelos resultados com as setas do teclado.</span></li>
+            <li><b>Formulário de contato com validação</b><span>Verifica nome, e-mail, assunto, mensagem e aceite, mostra o erro ao lado de cada campo, conta os caracteres e confirma o envio na tela.</span></li>
+            <li><b>Filtros da agenda</b><span>Botões para mostrar só Games ou só Cinema e opção para esconder os lançamentos que já saíram.</span></li>
+            <li><b>Lembrete no calendário</b><span>Gera um arquivo <code>.ics</code> que abre no calendário do celular ou do computador.</span></li>
+            <li><b>Contagem regressiva</b><span>Dias, horas, minutos e segundos até o lançamento em destaque; depois da data, o banner muda sozinho para “Já disponível”.</span></li>
+            <li><b>Manchetes rotativas</b><span>Faixa no topo que troca a manchete a cada 4,5 segundos, com botões de anterior e próxima.</span></li>
+            <li><b>Botão “Ver mais”</b><span>Nas páginas de categoria, mostra as notícias restantes sem recarregar a página.</span></li>
+            <li><b>Menu hambúrguer</b><span>No celular, o menu abre em tela cheia e fecha com o botão ou com a tecla Esc.</span></li>
+            <li><b>Perguntas frequentes em sanfona</b><span>Na página de contato, cada pergunta abre e fecha ao clicar.</span></li>
+            <li><b>Animações</b><span>Números que contam até o valor em Quem somos, cards que inclinam seguindo o mouse e elementos que surgem ao rolar a página.</span></li>
+          </ol>
+        </section>
+
+        <section class="doc-sec" id="requisitos">
+          <h2>9. Requisitos atendidos</h2>
+          <div class="table-wrap">
+            <table class="req">
+              <thead><tr><th>Requisito</th><th>Como foi atendido</th><th>Situação</th></tr></thead>
+              <tbody>
+                <tr><td>Quantidade de páginas</td><td>8 páginas distintas: Início, Games, Cinema, Tecnologia, Agenda, Quem somos, Contato e Projeto.</td><td>✓ Atendido</td></tr>
+                <tr><td>Navegação</td><td>Menu fixo no topo de todas as páginas, com a página atual destacada; menu hambúrguer no celular; trilha de navegação; links no rodapé.</td><td>✓ Atendido</td></tr>
+                <tr><td>Identidade visual</td><td>Logotipo próprio, paleta com cor por categoria e tipografia Archivo + Inter (seção 6).</td><td>✓ Atendido</td></tr>
+                <tr><td>Responsividade</td><td>Layout <i>mobile first</i> com pontos de quebra em 640, 860 e 1000 px; imagens responsivas.</td><td>✓ Atendido</td></tr>
+                <tr><td>Conteúdo</td><td>Mais de 30 notícias com imagem, resumo e fonte; agenda de estreias; textos institucionais.</td><td>✓ Atendido</td></tr>
+                <tr><td>Interatividade</td><td>10 recursos interativos (seção 8).</td><td>✓ Atendido</td></tr>
+                <tr><td>Usabilidade</td><td>Busca, trilha de navegação, foco visível no teclado, textos alternativos nas imagens, rótulos nos campos e respeito à preferência de reduzir animações.</td><td>✓ Atendido</td></tr>
+                <tr><td>Rodapé</td><td>Em todas as páginas: links úteis, e-mail, redes sociais, posts recentes e categorias.</td><td>✓ Atendido</td></tr>
+                <tr><td>Publicação</td><td>Publicado na Vercel e também pode rodar localmente (seção 10).</td><td>✓ Atendido</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="doc-sec" id="publicacao">
+          <h2>10. Publicação</h2>
+          <ul class="bul">
+            <li><b>Online:</b> [cole aqui o link da Vercel]</li>
+            <li><b>Código-fonte:</b> <a href="https://github.com/valdenor-png/janverse" target="_blank" rel="noopener" style="text-decoration:underline">github.com/valdenor-png/janverse</a></li>
+            <li><b>Local:</b> abra a pasta do projeto no terminal, rode <code>python -m http.server 8000</code> e acesse <code>http://localhost:8000</code>. Também é possível abrir o <code>index.html</code> direto no navegador.</li>
+          </ul>
+          <p>Como o site é estático (só HTML, CSS e JavaScript), não precisa de etapa de compilação: a Vercel publica os arquivos do repositório como estão.</p>
+          <p class="note"><b>Observação:</b> o site não tem servidor. Por isso, o formulário de contato valida os dados e confirma o envio na tela, mas não envia a mensagem de verdade. Essa é uma das melhorias futuras listadas no quadro Kanban.</p>
+        </section>
+
+        <section class="doc-sec" id="creditos">
+          <h2>11. Créditos e fontes</h2>
+          <ul class="bul">
+            <li><b>Notícias:</b> resumos próprios de matérias publicadas por Deadline, TechRadar, The Numbers, Showmetech, Game Overdrive, Jornal dos Jogos e Wikipedia. O link da fonte aparece em cada notícia.</li>
+            <li><b>Imagens:</b> <a href="https://unsplash.com" target="_blank" rel="noopener" style="text-decoration:underline">Unsplash</a>, usadas como ilustração.</li>
+            <li><b>Fontes tipográficas:</b> <a href="https://fonts.google.com" target="_blank" rel="noopener" style="text-decoration:underline">Google Fonts</a> (Archivo e Inter).</li>
+            <li><b>Nomes e e-mails da redação</b> são fictícios, criados para o trabalho.</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- =========================================================
+     RODAPÉ
+     ========================================================= -->
+<footer class="footer" id="rodape">
+  <div class="container footer-top">
+    <div>
+      <h4>Links úteis</h4>
+      <p class="f-about">O JANVERSE é uma revista digital de games e cinema. Toda notícia traz o link da fonte original, porque informação boa se confere.</p>
+      <ul class="f-links">
+        <li><a href="sobre.html">Quem somos</a></li>
+        <li><a href="contato.html">Fale conosco</a></li>
+        <li><a href="mailto:contato@janverse.com.br">contato@janverse.com.br</a></li>
+        <li><a href="projeto.html">Sobre o projeto (documentação)</a></li>
+      </ul>
+      <ul class="socials">
+      <li><a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a></li>
+      <li><a href="https://youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><svg><use href="#i-youtube"/></svg></a></li>
+      <li><a href="https://x.com/" target="_blank" rel="noopener" aria-label="X"><svg><use href="#i-x"/></svg></a></li>
+      <li><a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#i-tiktok"/></svg></a></li>
+      <li><a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-facebook"/></svg></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Posts recentes</h4>
+      <div class="f-recent"></div>
+    </div>
+    <div>
+      <h4>Categorias</h4>
+      <div class="f-cats">
+        <a href="games.html" data-cat="Games">Games <span data-count="Games"></span></a>
+        <a href="cinema.html" data-cat="Cinema">Cinema <span data-count="Cinema"></span></a>
+        <a href="tecnologia.html" data-cat="Tecnologia">Tecnologia <span data-count="Tecnologia"></span></a>
+        <a href="agenda.html">Agenda</a>
+        <a href="index.html#destaques">Destaques</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 JANVERSE · Trabalho acadêmico de Programação Web, IFPA Campus Castanhal.</p>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="cinema.html">Cinema</a></li>
+        <li><a href="tecnologia.html">Tecnologia</a></li>
+        <li><a href="agenda.html">Agenda</a></li>
+        <li><a href="sobre.html">Quem Somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="projeto.html">Projeto</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<a href="#topo" class="to-top" aria-label="Voltar ao topo"><svg><use href="#i-up"/></svg></a>
+
+<script src="js/dados.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

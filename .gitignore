@@ -3,3 +3,6 @@ _versao-1-janverse/
 .vercel
 .DS_Store
 Thumbs.db
+
+# enunciado da atividade (não versionar)
+*.pdf
